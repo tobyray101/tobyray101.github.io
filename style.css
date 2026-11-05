@@ -28,8 +28,46 @@ img {
 header {
   text-align: center;
   color: var(--cream);
-  padding: 60px 20px;
   background-color: var(--forest);
+}
+
+.banner-image {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+}
+
+.banner-image img {
+    width: 100%;
+    height: auto;
+    display: block;
+    
+    filter: brightness(75%) sepia(20%) contrast(105%);
+}
+
+/* Torn bottom edge */
+.banner-image::after {
+    content: "";
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 18px;
+    background: var(--forest);
+
+    clip-path: polygon(
+        0% 35%, 3% 45%, 6% 30%, 9% 50%,
+        12% 35%, 15% 55%, 18% 30%, 21% 45%,
+        24% 35%, 27% 55%, 30% 40%, 33% 30%,
+        36% 50%, 39% 35%, 42% 55%, 45% 35%,
+        48% 45%, 51% 30%, 54% 50%, 57% 35%,
+        60% 55%, 63% 35%, 66% 45%, 69% 30%,
+        72% 50%, 75% 35%, 78% 55%, 81% 35%,
+        84% 45%, 87% 30%, 90% 50%, 93% 35%,
+        96% 55%, 100% 35%,
+        100% 100%, 0% 100%
+    );
 }
 
 header h1 {
@@ -52,6 +90,7 @@ header button {
   color: var(--oxblood);
   border: none;
   padding: 12px 24px;
+  margin-bottom: 25px;
   font-size: 20px;
   cursor: pointer;
   border-radius: var(--radius);
@@ -105,16 +144,30 @@ header button {
 }
 
 #section3 {
-    align-items: center;
     padding: 60px 10%;
+    text-align: center;
 }
 
-.section3 table {
-
+#section3 table {
+    margin: 0 auto;
+    border-collapse: collapse;
+    width: auto;
 }
 
-.section3 td {
+#section3 td {
     padding: 20px;
+    vertical-align: middle;
+}
+
+#section3 img {
+    width: 200px;
+    height: auto;
+    display: block;
+}
+
+.section3text {
+    text-align: center;
+    margin-top: 30px;
 }
 
 .section3text {
