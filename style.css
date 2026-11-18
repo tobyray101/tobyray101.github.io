@@ -94,6 +94,12 @@ header button {
   font-size: 20px;
   cursor: pointer;
   border-radius: var(--radius);
+  box-shadow: rgba(0, 0, 0, 0.1);
+}
+
+header button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
 }
 
 .headdivider {
@@ -103,12 +109,31 @@ header button {
     margin: 40px auto;
 }
 
+.headsection {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+}
+
+.headtext {
+    grid-column-start: 1;
+    grid-column-end: 2;
+}
+.headimage {
+    grid-column-start: 2;
+    grid-column-end: 3;
+}
+#logo {
+    display: block;
+    margin: 10px auto;
+    max-width: 400px;
+    height: auto;
+}
 
 
 .divider {
-  width: 80%;
+  width: 70%;
   height: 1px;
-  background-color: var(--ink);
+  background-color: var(--oxblood);
   margin: 40px auto;
 }
 
@@ -116,7 +141,7 @@ header button {
     display: flex;
     align-items: center;
     gap: 60px;
-    padding: 60px 10%;
+    padding: 20px 10%;
 }
 
 #lifestyle {
@@ -135,16 +160,17 @@ header button {
 }
 
 .section2text h3 {
-    font-size: 28px;
+    font-size: 30px;
     margin-bottom: 25px;
 }
 
 .section2text p {
     line-height: 1.8;
+    font-size: 18px;
 }
 
 #section3 {
-    padding: 60px 10%;
+    padding: 20px 7.5%;
     text-align: center;
 }
 
@@ -160,7 +186,7 @@ header button {
 }
 
 #section3 img {
-    width: 200px;
+    width: 240px;
     height: auto;
     display: block;
 }
@@ -176,12 +202,13 @@ header button {
 }
 
 .section3text h3 {
-    font-size: 28px;
+    font-size: 32px;
     margin-bottom: 25px;
 }
 
 .section3text p {
     line-height: 1.8;
+    font-size: 20px;
 }
 
 .section3text button {
@@ -192,6 +219,12 @@ header button {
     font-size: 20px;
     cursor: pointer;
     border-radius: var(--radius);
+    box-shadow:rgba(0, 0, 0, 0.1)
+}
+
+.section3text button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
 }
 
 #dust\&glorylogo {
@@ -204,7 +237,7 @@ header button {
 #product1, #product2, #product3, #product4 {
   display: block;
   margin: 20px auto;
-  max-width: 200px;
+  max-width: 240px;
   height: auto;
 }
 
@@ -213,7 +246,7 @@ header button {
     flex-direction: row-reverse;
     align-items: center;
     gap: 60px;
-    padding: 60px 10%;
+    padding: 20px 10%;
 }
 
 #countrychristmas {
@@ -232,7 +265,120 @@ header button {
 }
 
 .section4text h3 {
-    font-size: 28px;
+    font-size: 32px;
     margin-bottom: 25px;
 }
 
+.section4text p {
+    line-height: 1.8;
+    font-size: 20px;
+}
+
+.section4text button {
+    background-color: var(--oxblood);
+    color: var(--cream);
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: var(--radius);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+.section4text button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+#section5 {
+    padding: 20px 10%;
+    text-align: center;
+}
+
+#section5 h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+#section5 p {
+    line-height: 1.8;
+    font-size: 20px;
+}
+
+#section5 img {
+    display: block;
+    margin: 20px auto;
+    margin-bottom: 35px;
+    max-width: 300px;
+    height: auto;
+}
+
+#section5 button {
+    background-color: var(--oxblood);
+    color: var(--cream);
+    border: none;
+    padding: 12px 24px;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: var(--radius);
+    box-shadow: 0, rgba(0, 0, 0, 0.1);
+}
+
+.section5text button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.enddivider {
+    width: 85%;
+    height: 2px;
+    background-color: var(--forest);
+    margin: 40px auto;
+}
+
+#section6 {
+    padding: 10px 10%;
+    text-align: center;
+    background-color: var(--forest);
+    color: var(--cream);
+}
+
+#section6 h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+#section6p1 {
+    font-size: 20px;
+}
+
+#section6 button {
+    background-color: var(--oxblood);
+    color: var(--cream);
+    border: none;
+    padding: 12px 24px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: var(--radius);
+    box-shadow:rgba(0, 0, 0, 0.1)
+}
+
+#section6 button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+#section6p2 {
+    font-size: 18px;
+}
+
+#section6 h5 {
+    color: var(--cream);
+    font-size: 14px;
+}
+
+.section6divider {
+    width: 80%;
+    height: 1px;
+    background-color: var(--gold);
+    margin: 40px auto;
+}
