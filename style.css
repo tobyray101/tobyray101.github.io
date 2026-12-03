@@ -137,6 +137,18 @@ header button:hover {
   margin: 40px auto;
 }
 
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: opacity 0.7s ease,
+                transform 0.7s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
 #section2 {
     display: flex;
     align-items: center;
@@ -267,6 +279,7 @@ header button:hover {
 .section4text h3 {
     font-size: 32px;
     margin-bottom: 25px;
+    font-family: 'Arial', sans-serif;
 }
 
 .section4text p {
@@ -382,6 +395,17 @@ header button:hover {
     background-color: var(--gold);
     margin: 40px auto;
 }
+
+/*     Laptop/Tablet View    */
+
+    @media (max-width: 1024px) { 
+
+        #section3 img {
+            width: 200px;
+            height: auto;
+            display: block;
+        }
+    }
 
 /*     Mobile View    */
 
